@@ -1,0 +1,83 @@
+﻿@model StudentViewModel
+
+<!--begin::App Main-->
+<main class="app-main">
+
+    <div class="app-content">
+
+        <div class="container-fluid">
+
+            <div class="row g-4 justify-content-center">
+
+
+                <div class="col-md-8 ">
+
+                    <div class="card card-primary card-outline mb-6">
+                        <div class="card-header">
+                            <div class="card-title">Add Student</div>
+                        </div>
+                        <!--begin::Form-->
+                        <form method="post" action="/Student/SaveAdd">
+
+                            <div class="card-body">
+
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label"></label>
+                                    <input asp-for="Name" class="form-control" placeholder="Enter The Employee Name" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="Age" class="form-label"></label>
+                                    <input asp-for="Age" class="form-control" placeholder="Enter The Age" />
+                                    <span asp-validation-for="Age" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="Email" class="form-label"></label>
+                                    <input asp-for="Email" class="form-control" placeholder="Enter The Age" />
+                                    <span asp-validation-for="Email" class="text-danger"></span>
+                                </div>
+                               
+                                <div class="mb-3">
+                                    <label asp-for="Address" class="form-label"></label>
+                                    <input asp-for="Address" class="form-control" placeholder="Enter The Address" />
+                                    <span asp-validation-for="Address" class="text-danger"></span>
+                                </div>
+                                
+                                <div class="mb-3">
+                                    <label asp-for="ImageUrl" class="form-label"></label>
+                                    <input asp-for="ImageUrl" class="form-control" placeholder="Enter The ImgUrl" />
+                                    <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                                </div>
+                              
+                              
+
+
+                            </div>
+
+
+                            <!--begin::Footer-->
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-primary">Add Student</button>
+                            </div>
+                            <!--end::Footer-->
+                        </form>
+                        <!--end::Form-->
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+<!--end::App Main-->
+@section Scripts_JQuery {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

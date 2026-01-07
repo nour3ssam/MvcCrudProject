@@ -1,0 +1,73 @@
+﻿@model CourseViewModel
+
+<!--begin::App Main-->
+<main class="app-main">
+
+    <div class="app-content">
+
+        <div class="container-fluid">
+
+            <div class="row g-4 justify-content-center">
+
+
+                <div class="col-md-8 ">
+
+                    <div class="card card-primary card-outline mb-6">
+                        <div class="card-header">
+                            <div class="card-title">Add Course</div>
+                        </div>
+                        <!--begin::Form-->
+                        <form method="post" action="/Course/SaveAdd">
+
+                            <div class="card-body">
+
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label"></label>
+                                    <input asp-for="Name" class="form-control" placeholder="Enter The Department name" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="Degree" class="form-label"></label>
+                                    <input asp-for="Degree" class="form-control" placeholder="Enter The Degree" />
+                                    <span asp-validation-for="Degree" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="MinDegree" class="form-label"></label>
+                                    <input asp-for="MinDegree" class="form-control" placeholder="Enter The MinDegree" />
+                                    <span asp-validation-for="MinDegree" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="Hours" class="form-label"></label>
+                                    <input asp-for="Hours" class="form-control" placeholder="Enter The Hour" />
+                                    <span asp-validation-for="Hours" class="text-danger"></span>
+                                </div>
+
+                            </div>
+
+
+                            <!--begin::Footer-->
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-primary">Add Course</button>
+                            </div>
+                            <!--end::Footer-->
+                        </form>
+                        <!--end::Form-->
+                    </div>
+
+                </div>
+
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+<!--end::App Main-->
+@section Scripts_JQuery {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}

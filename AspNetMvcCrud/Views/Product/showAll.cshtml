@@ -1,0 +1,40 @@
+﻿@model List<product>
+
+<h1> @ViewBag.emg</h1>
+
+<table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Price</th>
+                <th>ImgUrl</th>
+                 <th>Action</th>
+
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Id</td>
+                    <td>@item.Name</td>
+                    <td>@item.Address</td>
+                    <td>@item.Price</td>
+                    <td>
+                        <img src="~/images/item4.jpg" alt="@item.Name" width="30px" height="20px" />
+                    </td>
+                    <td>
+                        <button> Edit </button>
+
+                    </td>
+                </tr>
+
+            }
+        </tbody>
+
+    </table>
+
+

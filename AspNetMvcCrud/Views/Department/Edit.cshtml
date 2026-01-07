@@ -1,0 +1,76 @@
+﻿@model DepartmentViewModel
+
+<!--begin::App Main-->
+<main class="app-main">
+
+
+    <div class="app-content">
+
+        <div class="container-fluid">
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-8 ">
+
+                    <div class="card card-primary card-outline mb-4">
+
+                        <div class="card-header">
+                            <div class="card-title">Edit Department</div>
+                        </div>
+
+                        <!--begin::Form-->
+                        <form method="post" action="/Department/SaveEdit/@Model.Id">
+
+                            <div class="card-body">
+                                <input type="hidden" asp-for="Id" />
+
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label"></label>
+                                    <input asp-for="Name" class="form-control" placeholder="Enter The Department name" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+                                <div class="mb-3">
+                                    <label asp-for="City" class="form-label"></label>
+                                    <input asp-for="City" class="form-control" placeholder="Enter City" />
+                                    <span asp-validation-for="City" class=" text-danger"></span>
+                                </div>
+
+                            </div>
+
+                            <!--begin::Footer-->
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-primary">Submit</button>
+                            </div>
+                            <!--end::Footer-->
+                        </form>
+                        <!--end::Form-->
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</main>
+<!--end::App Main-->
+@section Scripts_JQuery {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+

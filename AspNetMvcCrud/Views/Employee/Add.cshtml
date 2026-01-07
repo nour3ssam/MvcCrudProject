@@ -1,0 +1,121 @@
+﻿@model EmployeeViewModel
+
+<!--begin::App Main-->
+<main class="app-main">
+
+    <div class="app-content">
+
+        <div class="container-fluid">
+
+            <div class="row g-4 justify-content-center">
+
+
+                <div class="col-md-8 ">
+
+                    <div class="card card-primary card-outline mb-6">
+                        <div class="card-header">
+                            <div class="card-title">Add Employee</div>
+                        </div>
+                        <!--begin::Form-->
+                        <form method="post" action="/Employee/SaveAdd">
+
+                            <div class="card-body">
+
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label"></label>
+                                    <input asp-for="Name" class="form-control" placeholder="Enter The Employee Name" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Age" class="form-label"></label>
+                                    <input asp-for="Age" class="form-control" placeholder="Enter Age" />
+                                    <span asp-validation-for="Age" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Email" class="form-label"></label>
+                                    <input asp-for="Email" class="form-control" placeholder="Enter Email" />
+                                    <span asp-validation-for="Email" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Address" class="form-label"></label>
+                                    <input asp-for="Address" class="form-control" placeholder="Enter Address" />
+                                    <span asp-validation-for="Address" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Salary" class="form-label"></label>
+                                    <input asp-for="Salary" class="form-control" placeholder="Enter Salary" />
+                                    <span asp-validation-for="Salary" class="text-danger"></span>
+                                </div>
+
+
+                                <div class="mb-3">
+                                    <label asp-for="ImageUrl" class="form-label"></label>
+                                    <input asp-for="ImageUrl" class="form-control" placeholder="Enter ImageUrl" />
+                                    <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                                </div>
+
+
+
+                                <div class="mb-3">
+                                    <label asp-for="DeptId" class="form-label">Department Name</label>
+                                    <select asp-for="DeptId" asp-items="ViewBag.Departments" class="form-control">
+                                        <option value="0">-- Select Department --</option>
+                                    </select>
+                                    <span asp-validation-for="DeptId" class="text-danger"></span>
+                                </div>
+
+
+
+                                @* <div class="mb-3">
+                                    <label for="Department_Name" class="form-label">Department Name</label>
+                                    <select name="DeptId" id="Department_Name" class="form-control">
+
+                                        <option value="0">-- Select Department --</option>
+                                        @foreach (var dept in ViewBag.Departments)
+                                        {
+                                            <option value="@dept.Id" selected="@(dept.Id == Model?.DeptId)">
+                                                @dept.Name
+                                            </option>
+                                        }
+                                    </select>
+                                     <span asp-validation-for="DeptId" class="text-danger"></span>
+                                </div> *@
+
+                            </div>
+
+
+
+
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-primary">Add Employee</button>
+                            </div>
+                        <!--end::Footer-->
+                        </form>
+                        <!--end::Form-->
+
+                    </div>
+
+
+                    <!--begin::Footer-->
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+    </div>
+
+
+</main>
+@section Scripts_JQuery {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+}
+<!--end::App Main-->
